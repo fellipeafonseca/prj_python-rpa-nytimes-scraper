@@ -16,6 +16,14 @@ Os dados extraídos são:
 
 As notícias são salvas e é gerado um arquivo (`noticias.csv`) na raiz do projeto com dados extraídos.
 
+## 📄 Documentação do Projeto (PDD & SDD)
+Este projeto segue padrões corporativos de documentação RPA:
+* [📋 PDD (Process Definition Document)](./docs/PDD.md) — Mapeamento do processo (As-Is / To-Be), escopo e regras de negócio.
+* [⚙️ SDD (Solution Design Document)](./docs/SDD.md) — Arquitetura ReFramework, stack técnica, integração via API e containerização.
+
+
+
+
 ## 📽️ Demonstração
 
 ### Execução Local
